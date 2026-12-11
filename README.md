@@ -112,6 +112,7 @@
 				align="center"
 				src="./assets/backstage-pass-vol2-main.png"
 				alt="a ticket to an amusement park bearing the words 'Mad Alex presents the Carnival of Calamity Backstage with the 'Pass' stamped on it and made to appear like blood. On the right, in sideways script, are printed 'The Groundskeeper' beside 'Admit One' and a QR code. The QR code goes nowhere"
+				width="600px"
 			/>
 		</a>
 		<br>
