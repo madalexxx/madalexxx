@@ -1,0 +1,12 @@
+{
+	"folders": [
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"window.autoDetectColorScheme": true,
+		"workbench.preferredLightColorTheme": "Carousel Mirage Dreamcode",
+		"workbench.preferredDarkColorTheme": "Carousel Mirage Hologram"
+	}
+}
