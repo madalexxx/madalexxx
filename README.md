@@ -48,7 +48,7 @@
 			</picture>
 		</a>
 		</p>
-		Support my work
+		<p>Support my work</p>
 		<p id="tip-jar">
 		<a href="https://ko-fi.com/madalexxx">
 			<picture>
